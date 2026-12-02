@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Kavinila28/Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Kavinila28/Leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Kavinila28/Leetcode/tree/master/0069-sqrtx) |
+| [0258-add-digits](https://github.com/Kavinila28/Leetcode/tree/master/0258-add-digits) |
 ## Recursion
 |  |
 | ------- |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Kavinila28/Leetcode/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/Kavinila28/Leetcode/tree/master/0258-add-digits) |
 ## String Matching
 |  |
 | ------- |
@@ -207,4 +209,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/Kavinila28/Leetcode/tree/master/0257-binary-tree-paths) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Kavinila28/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
